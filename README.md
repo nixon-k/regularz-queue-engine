@@ -7,8 +7,9 @@ I owned the queue engine in a team of seven (Software Engineering Project 3, Sin
 
 > The team code lives in a private school repository. This page explains what I built, how it works, and what I learned.
 
-![Order screen with live wait time](<img width="242" height="504" alt="Screenshot 2026-11-27 202814" src="https://github.com/user-attachments/assets/ae3c0357-2c4b-4487-8fac-62c1b17fca64" />)
-(<img width="248" height="514" alt="Screenshot 2026-11-27 202947" src="https://github.com/user-attachments/assets/3f76d3a4-1c67-4477-999e-c1edef531e51" />)(<img width="249" height="513" alt="Screenshot 2026-11-27 202910" src="https://github.com/user-attachments/assets/c9f9999c-df57-4420-8dd7-b060f3f922a5" />)
+<img width="242" height="504" alt="Screenshot 2026-11-27 202814" src="https://github.com/user-attachments/assets/ae3c0357-2c4b-4487-8fac-62c1b17fca64" />
+<img width="248" height="514" alt="Screenshot 2026-11-27 202947" src="https://github.com/user-attachments/assets/3f76d3a4-1c67-4477-999e-c1edef531e51" />
+<img width="249" height="513" alt="Screenshot 2026-11-27 202910" src="https://github.com/user-attachments/assets/c9f9999c-df57-4420-8dd7-b060f3f922a5" />
 
 ## The problem
 Customers ordering ahead need to know when their order will be ready. The first version gave everyone a fixed estimate at checkout: the slowest item's prep time. It ignored how many orders were already waiting, so during a lunch rush the estimate was badly wrong.
